@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="README_CN.md">中文文档</a> | <a href="README.md">English</a>
+</p>
+
+<p align="center">
   <a href="#features">Features</a> •
   <a href="#installation">Installation</a> •
   <a href="#quick-start">Quick Start</a> •
@@ -152,13 +156,50 @@ ReActFlow Architecture
 | Cost transparent | Unknown token usage |
 | Minimal dependencies | Heavy dependency chains |
 
-## Contributing
+## Academic Reference
 
-We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
+This framework implements the **ReAct (Reasoning + Acting)** paradigm from the following paper:
+
+> **ReAct: Synergizing Reasoning and Acting in Language Models**
+>
+> Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik R. Narasimhan, Yuan Cao
+>
+> *ICLR 2023*
+>
+> Paper: https://arxiv.org/abs/2210.03629
+
+```bibtex
+@inproceedings{yao2023react,
+  title={ReAct: Synergizing Reasoning and Acting in Language Models},
+  author={Yao, Shunyu and Zhao, Jeffrey and Yu, Dian and Du, Nan and Shafran, Izhak and Narasimhan, Karthik R and Cao, Yuan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2023}
+}
+```
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+This project is licensed under the [MIT License](LICENSE).
+
+```
+MIT License
+
+Copyright (c) 2024 AI Agent Research Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+```
+
+## Contributing
+
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
 
 ---
 
